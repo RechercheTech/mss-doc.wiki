@@ -1,6 +1,9 @@
 ## To build / rebuild the index page:
-There is a folder /home/mss/offlineweb/mss/indexer/
-Any change to index.html should go in indexer/htmls/*.html and running ./indexer.sh will create index.html
+There is a folder ```/home/mss/offlineweb/mss/indexer/```
+
+Any change to *index.html* should go in *indexer/htmls/\*.html* and running the following command will create index.html
+
+```./indexer.sh```
 
 ### e.g. to remove kalite
 
