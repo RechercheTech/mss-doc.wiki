@@ -1,1 +1,1 @@
-Welcome to the mss wiki!
+Welcome to the mss-doc wiki!
